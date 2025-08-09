@@ -1,0 +1,11 @@
+.searchBar .form-control:focus {
+  box-shadow: none;
+}
+
+.searchBar .input-group-text {
+  background-color: white;
+}
+
+.searchBar input {
+  min-height: 45px;
+}

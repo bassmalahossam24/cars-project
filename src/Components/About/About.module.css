@@ -1,0 +1,55 @@
+.whyChooseUs {
+  background-color: #f5faff;
+}
+
+.chooseBtn {
+  border-radius: 10px;
+  font-size: 0.9rem;
+  padding: 6px 16px;
+  background-color: #e3ecf7;
+  color: #007bff;
+  border: none;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.heading {
+  font-size: calc(1.3rem + 1vw);
+  color: #1d1d1d;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.featureItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.iconBox {
+  background-color: #e8f0ff;
+  border-radius: 15px;
+  padding: 10px;
+  min-width: 50px;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconBox img {
+  width: 24px;
+  height: 24px;
+}
+
+.title {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.desc {
+  margin: 0;
+  color: #555;
+  font-size: 0.95rem;
+}

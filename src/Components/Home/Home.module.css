@@ -1,0 +1,46 @@
+.secText h1 {
+  font-size: calc(1.375rem + 1.5vw);
+  line-height: 1.2;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.secText p {
+  font-size: 1.1rem;
+  color: #6c757d;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.secCar img {
+  max-width: 100%;
+  height: auto;
+  animation: car-move 2s ease forwards;
+}
+
+@keyframes car-move {
+  0% {
+    transform: translateX(100px) scale(0.5);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+}
+
+.secOne {
+  height: 40vh;
+  animation: height-sec 2s ease forwards;
+  overflow: hidden;
+  transition: height 2s ease;
+}
+
+@keyframes height-sec {
+  0% {
+    height: 40vh;
+  }
+  100% {
+    height: 70vh;
+  }
+}

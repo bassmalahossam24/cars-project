@@ -1,0 +1,54 @@
+.titleButton{
+    background-color: rgba(21, 114, 211, 0.1);
+    padding : 1rem 2rem;
+    width: 161px;
+    border: none;
+    font-weight: 500;
+    font-size: .8rem;
+    font-style: medium;
+}
+
+.titleText{
+    font-weight: 500;
+    font-size:2.3rem;
+}
+.stepsItem{
+    background-color: rgba(236, 245, 255, 1);
+    width: 112px
+}
+.iconBox {
+  width: 80px;
+  height: 80px;
+  background-color: #f0f6ff; 
+  border-radius: 16px;
+  margin-bottom: 10px;
+}
+.sliderWrapper {
+  width: 100%;
+  overflow: hidden;
+  gap: 30px;
+}
+
+.iconSlider {
+  display: flex;
+  animation: scrollLeft 10s linear infinite;
+}
+
+.slide {
+  flex: 0 0 auto;
+  width: 25%; 
+  text-align: center;
+}
+
+.slide img {
+  max-width: 100%;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
